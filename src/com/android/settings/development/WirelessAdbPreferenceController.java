@@ -111,7 +111,7 @@ public class WirelessAdbPreferenceController extends DeveloperOptionsPreferenceC
         int port = LineageSettings.Secure.getInt(mContext.getContentResolver(),
                 LineageSettings.Secure.ADB_PORT, -1);
         boolean enabled = port > 0;
-        WifiInfo wifiInfo = mWifiManager.getConnectionInfo();
+        WifiInfo wifiInfo = mWifiManager != null ? mWifiManager.getConnectionInfo() : null;
 
         if (enabled && wifiInfo != null) {
             String hostAddress = NetworkUtils.intToInetAddress(

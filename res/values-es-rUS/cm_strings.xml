@@ -105,4 +105,11 @@
     <string name="fast_charging_summary">Desactivar para reducir el calor producido por el dispositivo mientras se carga o para extender la duración de la batería</string>
     <string name="ssh_server_title">Servidor SSH</string>
     <string name="ssh_server_summary">Aceptar conexiones SSH como root con las llaves de /data/ssh/authorized_keys</string>
+    <string name="root_access">Acceso de superusuario (root)</string>
+    <string name="root_access_warning_title">¿Permitir acceso de superusuario?</string>
+    <string name="root_access_warning_message">¡Permitir a las aplicaciones solicitar acceso de superusuario es muy peligroso y puede comprometer la seguridad del sistema!</string>
+    <string name="root_access_none">Desactivado</string>
+    <string name="root_access_apps">Sólo aplicaciones</string>
+    <string name="root_access_adb">Sólo ADB</string>
+    <string name="root_access_all">Aplicaciones y ADB</string>
 </resources>

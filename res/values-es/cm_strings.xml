@@ -104,4 +104,11 @@
     <string name="backup_transport_title">Seleccionar el proveedor de la copia de seguridad</string>
     <string name="ssh_server_title">Servidor SSH</string>
     <string name="ssh_server_summary">Aceptar conexiones SSH como root con las llaves de /data/ssh/authorized_keys</string>
+    <string name="root_access">Acceso administrativo</string>
+    <string name="root_access_warning_title">¿Permitir acceso administrativo?</string>
+    <string name="root_access_warning_message">¡Permitir a las aplicaciones solicitar acceso administrativo es muy peligroso y puede comprometer la seguridad del sistema!</string>
+    <string name="root_access_none">Desactivado</string>
+    <string name="root_access_apps">Solo aplicaciones</string>
+    <string name="root_access_adb">Solo ADB</string>
+    <string name="root_access_all">Aplicaciones y ADB</string>
 </resources>

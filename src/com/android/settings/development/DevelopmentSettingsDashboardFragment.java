@@ -63,6 +63,7 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         implements SwitchBar.OnSwitchChangeListener, OemUnlockDialogHost, AdbDialogHost,
         WirelessAdbDialogHost, AdbClearKeysDialogHost, LogPersistDialogHost,
         UpdateRecoveryDialogHost,
+        RootAccessDialogHost,
         BluetoothA2dpHwOffloadRebootDialog.OnA2dpHwDialogConfirmedListener {
 
     private static final String TAG = "DevSettingsDashboard";
@@ -253,6 +254,20 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         final OemUnlockPreferenceController controller = getDevelopmentOptionsController(
                 OemUnlockPreferenceController.class);
         controller.onOemUnlockDismissed();
+    }
+
+    @Override
+    public void onRootAccessDialogConfirmed() {
+        final RootAccessPreferenceController controller =
+                getDevelopmentOptionsController(RootAccessPreferenceController.class);
+        controller.onRootAccessDialogConfirmed();
+    }
+
+    @Override
+    public void onRootAccessDialogDismissed() {
+        final RootAccessPreferenceController controller =
+                getDevelopmentOptionsController(RootAccessPreferenceController.class);
+        controller.onRootAccessDialogDismissed();
     }
 
     @Override
@@ -451,6 +466,7 @@ public class DevelopmentSettingsDashboardFragment extends RestrictedDashboardFra
         controllers.add(new DisableAutomaticUpdatesPreferenceController(context));
         controllers.add(new AdbPreferenceController(context, fragment));
         controllers.add(new AdbRootPreferenceController(context, fragment));
+        controllers.add(new RootAccessPreferenceController(context, fragment));
         controllers.add(new WirelessAdbPreferenceController(context, fragment));
         controllers.add(new ClearAdbKeysPreferenceController(context, fragment));
         controllers.add(new UpdateRecoveryPreferenceController(context, fragment));

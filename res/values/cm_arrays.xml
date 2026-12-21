@@ -15,6 +15,21 @@
      limitations under the License.
 -->
 <resources>
+    <!-- Root access -->
+    <string-array name="root_access_entries" translatable="false">
+        <item>@string/root_access_none</item>
+        <item>@string/root_access_apps</item>
+        <item>@string/root_access_adb</item>
+        <item>@string/root_access_all</item>
+    </string-array>
+
+    <string-array name="root_access_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
     <!-- Per-app notification settings: Timeout period in which the app notifications are muted. These are shown in a list dialog. -->
     <string-array name="app_notification_sound_timeout_entries" translatable="false">
         <item>@string/app_notification_sound_timeout_value_none</item>

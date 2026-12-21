@@ -197,4 +197,8 @@
     <!-- FastCharge feature -->
     <string name="fast_charging_title">Fast charging</string>
     <string name="fast_charging_summary">Disable to reduce the heat produced by the device while charging or to extend the lifespan of the battery</string>
+
+    <!-- SSH server -->
+    <string name="ssh_server_title">SSH server</string>
+    <string name="ssh_server_summary">Accept SSH logins as root with the keys in /data/ssh/authorized_keys</string>
 </resources>

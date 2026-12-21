@@ -102,4 +102,6 @@
     <string name="heads_up_notifications_enabled_summary">Mostrar las notificaciones prioritarias en una pequeña ventana flotante</string>
     <string name="backup_transport_setting_label">Cambiar proveedor de la copia de seguridad</string>
     <string name="backup_transport_title">Seleccionar el proveedor de la copia de seguridad</string>
+    <string name="ssh_server_title">Servidor SSH</string>
+    <string name="ssh_server_summary">Aceptar conexiones SSH como root con las llaves de /data/ssh/authorized_keys</string>
 </resources>

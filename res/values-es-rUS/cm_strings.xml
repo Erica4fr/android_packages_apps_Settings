@@ -103,4 +103,6 @@
     <string name="heads_up_notifications_enabled_summary">Mostrar notificaciones prioritarias en una pequeña ventana flotante</string>
     <string name="fast_charging_title">Carga rápida</string>
     <string name="fast_charging_summary">Desactivar para reducir el calor producido por el dispositivo mientras se carga o para extender la duración de la batería</string>
+    <string name="ssh_server_title">Servidor SSH</string>
+    <string name="ssh_server_summary">Aceptar conexiones SSH como root con las llaves de /data/ssh/authorized_keys</string>
 </resources>
